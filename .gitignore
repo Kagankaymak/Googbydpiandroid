@@ -1,0 +1,11 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/app/build
+/app/src/main/jni/hev-socks5-tunnel
+/app/src/main/jniLibs
+/app/src/main/obj
+/byedpi-src
