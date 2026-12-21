@@ -1,0 +1,1 @@
+-keep class com.goodbyedpi.turkey.core.TProxyService { *; }
